@@ -15,19 +15,21 @@ editor:
 
 ::: card-body
 
-### Causal Inference Observational Study
+### Adolescent Gun Violence Exposure and College Completion
 
-**Final Project** | *University of Michigan*
+**Study Report** | *University of Michigan*
 
-#### Adolescent Exposure to Gun Violence and College Completion
 
-A Causal Analysis Using NLSY97
+**Title**: Adolescent Exposure to Gun Violence and College Completion: A Causal Analysis Using NLSY97
+
+**Type**: Longitudinal Study (NLSY97)
+
+**Course**: Causal Inference - Final report
 
 `#FirearmViolence` `#LongitudinalStudy` `#NLSY97` `#R`
 `#CausalInference`
 
 <br> [📄 View Slide](B681_Final_Slides.pdf) | **Nov 2026**
-
 <br> [📄 View Report](B681_Final_Report.pdf) | **Dec 2026**
 
 The results presented in the slides may differ from those in the final report, as the report was revised following peer feedback and subsequent analytical updates.
@@ -41,24 +43,25 @@ The results presented in the slides may differ from those in the final report, a
 
 ::: card-body
 
-### Michigan AI Symposium
+### AI Target Discovery in Parkinson's Disease
 
-**Poster: #12** | *So et al.*
+**Poster #12** | *2026 AI Symposium*
 
-Systematic discovery of disease-modifying targets by prediction from knowledge graph-based AI model and experimental validation: Parkinson’s disease case
+**2026 Michigan AI Symposium**
+
+**Title**: Systematic discovery of disease-modifying targets by prediction from knowledge graph-based AI model and experimental validation: Parkinson’s disease case
 
 **Date**: October 20, 2026
 
-**Place**: Tishman Hall, Bob & Betty Beyster Bldg, Univ of Michigan
+**Place**: Tishman Hall, Univ of Michigan
 
-`#AIDrugDiscovery` `#KnowledgeGraph` `#AI` `#PosterPresentation`
-`#ParkinsonDisease`
+`#AI` `#DrugDiscovery` `#TargetIdentification` `#ParkinsonDisease` `#KnowledgeGraph` `#PosterPresentation`
 
 <br> [📄 Symposium Page](https://ai.engin.umich.edu/events/2026-ai-symposium/) | **Oct 2026**
 
 :::
 
-![](PosterPart.jpg){.card-img-bottom alt="poster" style="border:2px solid #c0392b; border-radius:2px;"}
+![Partial View of Poster](PosterPart.jpg){.card-img-bottom alt="poster" style="border:2px solid #c0392b; border-radius:2px;"}
 
 ::::
 :::::
@@ -70,18 +73,20 @@ Systematic discovery of disease-modifying targets by prediction from knowledge g
 
 ::: card-body
 
-### Health Data Science Report_2
+### Alzheimer's Dementia and Cognitive Health
 
-**Final Project** | *University of Michigan*
+**Complete Study Report** | *University of Michigan*
 
-#### Cognitive Health in the U.S.
+**Title**: Cognitive Health in the U.S.: An Ecological Study of Prevalence of Alzheimer’s Dementia and Its Potential Risk Factors
 
-An Ecological Study of Prevalence of Alzheimer’s Dementia and Its Potential Risk Factors
+**Type**: Ecological Study (Various Data Sources)
+
+**Course**: Health Data Science - Final report
 
 `#AlzheimersDisease` `#EcologicalStudy` `#Prevalence` `#R`
 `#DataScience`
 
-<br> [📄 View Report](https://biosoaji.github.io/final/) | **Mar 2026**
+<br> [📄 View Report](https://biosoaji.github.io/final/) | **Apr 2026**
 
 :::
 ::::
@@ -92,20 +97,23 @@ An Ecological Study of Prevalence of Alzheimer’s Dementia and Its Potential Ri
 
 ::: card-body
 
-### Health Data Science Report_1
+### Effects of Viagra on Mitochondrial Disease
 
-**Mid-term Project** | *University of Michigan*
+**Analysis report** | *University of Michigan*
 
-RNA-seq analysis of the GSE292178 dataset investigating the effects of the PDE5 inhibitor (Viagra) on mitochondrial disease.
+**Title**: Effects of the PDE5 inhibitor (Viagra) on mitochondrial disease
+
+**Type**: RNA-seq analysis (Dataset: GSE292178)
+
+**Course**: Health Data Science - Mid-term report
 
 `#RNAseqAnalysis` `#MitochondrialDisease` `#R` `#DataScience`
 
-<br> [📄 View Report](MidTermProject_So_Final_Rev.html) | **Mar 2026**
+<br> [📄 View Report](MidTermProject_So_Final_Rev.html) | **Feb 2026**
 
 :::
 
 ![](gene.jpg){.card-img-top alt="gene"}
-
 ::::
 :::::
 
@@ -114,13 +122,13 @@ RNA-seq analysis of the GSE292178 dataset investigating the effects of the PDE5 
 
 ::: card-body
 
-### AI Drug Discovery Paper
+### AI Drug Discovery in Parkinson's Disease
 
-**Journal: CSBJ** | *So et al.*
+**Paper Publication** | *Journal: CSBJ*
 
 AI application of a Biomedical Knowledge-Graph Database for Parkinson's Disease.
 
-*(First & Corresponding Author)*
+*I am the First & Corresponding Author*
 
 `#AIDrugDiscovery` `#KnowledgeGraph` `#AI` `#ResearchPaper`
 `#ParkinsonDisease`

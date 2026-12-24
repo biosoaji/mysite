@@ -1,0 +1,136 @@
+
+---
+title: "Projects"
+editor:
+  markdown:
+    wrap: 72
+---
+
+::::::::: {.grid}
+
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+
+![](gunviolence.jpeg){.card-img-top alt="gun"}
+
+::: card-body
+
+### Causal Inference Observational Study
+
+**Final Project** | *University of Michigan*
+
+#### Adolescent Exposure to Gun Violence and College Completion
+
+A Causal Analysis Using NLSY97
+
+`#FirearmViolence` `#LongitudinalStudy` `#NLSY97` `#R`
+`#CausalInference`
+
+<br> [📄 View Slide](B681_Final_Slides.pdf) | **Nov 2026**
+
+<br> [📄 View Report](B681_Final_Report.pdf) | **Dec 2026**
+
+The results presented in the slides may differ from those in the final report, as the report was revised following peer feedback and subsequent analytical updates.
+
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+
+::: card-body
+
+### Michigan AI Symposium
+
+**Poster: #12** | *So et al.*
+
+Systematic discovery of disease-modifying targets by prediction from knowledge graph-based AI model and experimental validation: Parkinson’s disease case
+
+**Date**: October 20, 2026
+
+**Place**: Tishman Hall, Bob & Betty Beyster Bldg, Univ of Michigan
+
+`#AIDrugDiscovery` `#KnowledgeGraph` `#AI` `#PosterPresentation`
+`#ParkinsonDisease`
+
+<br> [📄 Symposium Page](https://ai.engin.umich.edu/events/2026-ai-symposium/) | **Oct 2026**
+
+:::
+
+![](PosterPart.jpg){.card-img-bottom alt="poster" style="border:2px solid #c0392b; border-radius:2px;"}
+
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+
+![](brainImage.jpg){.card-img-top alt="brain"}
+
+::: card-body
+
+### Health Data Science Report_2
+
+**Final Project** | *University of Michigan*
+
+#### Cognitive Health in the U.S.
+
+An Ecological Study of Prevalence of Alzheimer’s Dementia and Its Potential Risk Factors
+
+`#AlzheimersDisease` `#EcologicalStudy` `#Prevalence` `#R`
+`#DataScience`
+
+<br> [📄 View Report](https://biosoaji.github.io/final/) | **Mar 2026**
+
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+
+![](gene.jpg){.card-img-top alt="gene"}
+
+::: card-body
+
+### Health Data Science Report_1
+
+**Mid-term Project** | *University of Michigan*
+
+RNA-seq analysis of the GSE292178 dataset investigating the effects of the PDE5 inhibitor (Viagra) on mitochondrial disease.
+
+`#RNAseqAnalysis` `#MitochondrialDisease` `#R` `#DataScience`
+
+<br> [📄 View Report](MidTermProject_So_Final_Rev.html) | **Mar 2026**
+
+:::
+::::
+:::::
+
+::::: {.g-col-12 .g-col-md-6}
+:::: {.card .h-100}
+
+::: card-body
+
+### AI Drug Discovery Paper
+
+**Journal: CSBJ** | *So et al.*
+
+AI application of a Biomedical Knowledge-Graph Database for Parkinson's Disease.
+
+*(First & Corresponding Author)*
+
+`#AIDrugDiscovery` `#KnowledgeGraph` `#AI` `#ResearchPaper`
+`#ParkinsonDisease`
+
+<br> [🔗 Read Paper](https://doi.org/10.1016/j.csbj.2025.12.035) | **Jan 2026**
+
+:::
+
+![](so_paper_head.jpg){.card-img-bottom alt="title" style="border:2px solid #c0392b; border-radius:2px;"}
+
+::::
+:::::
+
+:::::::::

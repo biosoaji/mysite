@@ -1,16 +1,17 @@
+
 ---
 title: "Projects"
-editor: 
-  markdown: 
+editor:
+  markdown:
     wrap: 72
 ---
 
-::::::::: grid
+::::::::: {.grid}
 
-::::: {.g-col-12 .g-col-md-4}
+::::: {.g-col-12 .g-col-md-6}
 :::: {.card .h-100}
 
-![](gunviolence.jpeg){.card-img-top alt="gun"}
+![](gunban.jpeg){.card-img-top alt="gun"}
 
 ::: card-body
 
@@ -35,7 +36,7 @@ The results presented in the slides may differ from those in the final report, a
 ::::
 :::::
 
-::::: {.g-col-12 .g-col-md-4}
+::::: {.g-col-12 .g-col-md-6}
 :::: {.card .h-100}
 
 ::: card-body
@@ -62,7 +63,7 @@ Systematic discovery of disease-modifying targets by prediction from knowledge g
 ::::
 :::::
 
-::::: {.g-col-12 .g-col-md-4}
+::::: {.g-col-12 .g-col-md-6}
 :::: {.card .h-100}
 
 ![](brainImage.jpg){.card-img-top alt="brain"}
@@ -86,10 +87,8 @@ An Ecological Study of Prevalence of Alzheimer’s Dementia and Its Potential Ri
 ::::
 :::::
 
-::::: {.g-col-12 .g-col-md-4}
+::::: {.g-col-12 .g-col-md-6}
 :::: {.card .h-100}
-
-![](gene.jpg){.card-img-top alt="gene"}
 
 ::: card-body
 
@@ -104,10 +103,13 @@ RNA-seq analysis of the GSE292178 dataset investigating the effects of the PDE5 
 <br> [📄 View Report](MidTermProject_So_Final_Rev.html) | **Mar 2026**
 
 :::
+
+![](gene.jpg){.card-img-top alt="gene"}
+
 ::::
 :::::
 
-::::: {.g-col-12 .g-col-md-4}
+::::: {.g-col-12 .g-col-md-6}
 :::: {.card .h-100}
 
 ::: card-body
